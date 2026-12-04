@@ -112,7 +112,7 @@ Do not modify the existing tracking CSV or unrelated Python scripts.
 
 Keep the program simple
 
-## Prompt 09 — Correct tracking to sample every 10 original frames
+## Prompt 08 — Correct tracking to sample every 10 original frames
 
 I need to correct an important detail in my Laboratory 1 bubble-tracking analysis.
 
@@ -146,7 +146,7 @@ Do not convert the video or change its fps.
 
 Keep the code simple and do not install additional libraries.
 
-## Prompt 10 — Calculate bubble position versus time
+## Prompt 09 — Calculate bubble position versus time
 
 Create a Python script named glycerol_position.py for Laboratory 1 – Viscosity.
 
@@ -166,7 +166,7 @@ Requirements:
 
 Do not calculate velocity, bubble radius or viscosity yet. Keep the script simple and use existing Python libraries.
 
-## Prompt 11 — Calculate velocity versus time
+## Prompt 10 — Calculate velocity versus time
 
 Create a new Python script called glycerol_velocity.py for Laboratory 1 – Viscosity.
 
@@ -216,7 +216,7 @@ Do not overwrite the original tracking, calibration, or position data.
 
 Keep the program simple and readable. Do not install additional libraries.
 
-## Prompt 12 — Inspect the unexpectedly high final velocity
+## Prompt 11 — Inspect the unexpectedly high final velocity
 
 Create a new Python script called verify_glycerol_last_frames.py for Laboratory 1 – Viscosity.
 
@@ -248,7 +248,7 @@ Please:
 
 Use only the libraries already installed and keep the script simple and readable.
 
-## Prompt 13 — Estimate the terminal velocity
+## Prompt 12 — Estimate the terminal velocity
 
 Create a new Python script called glycerol_terminal_velocity.py for Laboratory 1 – Viscosity.
 
@@ -294,7 +294,7 @@ Do not calculate viscosity yet.
 
 Keep the code short and readable. Do not install additional libraries.
 
-## Prompt 14 — Measure the radius of the tracked bubble
+## Prompt 13 — Measure the radius of the tracked bubble
 
 Create a new Python script called glycerol_bubble_radius.py for Laboratory 1 – Viscosity.
 
@@ -360,7 +360,7 @@ Do not overwrite any existing calibration, tracking, position or velocity files.
 
 Use only the libraries already installed, and keep the code simple and readable.
 
-## Prompt 15 — Measure the bubble radius in multiple frames
+## Prompt 14 — Measure the bubble radius in multiple frames
 
 Create a Python script named glycerol_radius_multiple.py for Laboratory 1 – Viscosity.
 
@@ -384,7 +384,7 @@ Requirements:
 
 Do not calculate viscosity or its uncertainty yet. Keep the program beginner-friendly and do not install new libraries.
 
-## Prompt 16 — Measure glycerol density
+## Prompt 15 — Measure glycerol density
 
 Create a new Python script called glycerol_density.py for Laboratory 1 – Viscosity.
 
@@ -434,7 +434,7 @@ Do not modify my existing radius, velocity, calibration or tracking files.
 
 Use only NumPy and standard Python libraries. Keep the code simple and readable.
 
-## Prompt 17 — Calculate glycerol viscosity
+## Prompt 16 — Calculate glycerol viscosity
 
 Create a new Python script called glycerol_viscosity.py for Laboratory 1 – Viscosity.
 
@@ -488,7 +488,7 @@ Please:
 
 15. Do not modify any existing tracking, calibration, radius, velocity or density files.
 
-## Prompt 19 — Check the consistency of calibration measurements
+## Prompt 17 — Check the consistency of calibration measurements
 
 Create a new Python script called glycerol_calibration_consistency.py for Laboratory 1 – Viscosity.
 
@@ -552,7 +552,7 @@ Use:
 
 15. Do not calculate uncertainty propagation yet.
 
-## Prompt 20 — Propagate the viscosity uncertainty
+## Prompt 18 — Propagate the viscosity uncertainty
 
 Create a new Python script called glycerol_uncertainty.py for Laboratory 1 – Viscosity.
 
@@ -632,7 +632,7 @@ Please:
 
 Keep the program simple, scientifically correct and easy to understand.
 
-## Prompt 21 — Plan one reusable program for all three fluids
+## Prompt 19 — Plan one reusable program for all three fluids
 
 I want to reorganize my Transport Phenomena Laboratory 1 project.
 
@@ -682,7 +682,7 @@ For now, only inspect the project and explain your proposed structure and the im
 
 Keep the solution beginner-friendly and compatible with our existing Python environment.
 
-## Prompt 22 — Implement video selection in the combined program
+## Prompt 20 — Implement video selection in the combined program
 
 We have completed the read-only project inspection.
 
@@ -752,7 +752,7 @@ After creating analyze_bubbles.py, explain how to run it from the VS Code termin
 
 Do not implement additional features until we have tested this first version.
 
-## Prompt 23 — Use the Windows file chooser to select videos
+## Prompt 21 — Use the Windows file chooser to select videos
 
 Modify the existing analyze_bubbles.py script.
 
@@ -790,7 +790,7 @@ Keep the code simple and beginner-friendly.
 
 After modifying the script, explain how I can run it from the VS Code terminal.
 
-## Prompt 24 — Add interactive spatial calibration
+## Prompt 22 — Add interactive spatial calibration
 
 Modify the existing analyze_bubbles.py program to add an interactive spatial calibration step.
 
@@ -850,7 +850,7 @@ Requirements:
 
 Keep the program beginner-friendly and explain how I should test the calibration step manually.
 
-## Prompt 25 — Save spatial calibration results
+## Prompt 23 — Save spatial calibration results
 
 Modify the existing analyze_bubbles.py program to save the calibration results for each experiment.
 
@@ -908,7 +908,7 @@ Please:
 
 After modifying the script, explain how to test that calibration.json is saved correctly.
 
-## Prompt 26 — Implement reusable manual bubble tracking
+## Prompt 24 — Implement reusable manual bubble tracking
 
 Modify the existing analyze_bubbles.py program to add reusable manual bubble tracking for Laboratory 1 – Viscosity.
 
@@ -988,7 +988,7 @@ Keep the code beginner-friendly, with clear instructions in the terminal and reu
 
 After implementing this stage, explain how to load my existing water calibration.json and track one rising bubble without recalibrating.
 
-## Prompt 27 — Enlarge small bubbles during manual tracking
+## Prompt 25 — Enlarge small bubbles during manual tracking
 
 Modify the existing analyze_bubbles.py to make manual tracking of very small bubbles easier.
 
@@ -1016,7 +1016,7 @@ Requirements:
 
 After implementing, explain how to test the enlarged tracking window using my existing water experiment.
 
-## Prompt 28 — Allow repeat tracking without overwriting files
+## Prompt 26 — Allow repeat tracking without overwriting files
 
 Modify the existing analyze_bubbles.py program.
 
@@ -1066,7 +1066,7 @@ Keep the modification simple and beginner-friendly.
 
 After implementing, explain how I can repeat tracking in my existing Water experiment using a different time interval.
 
-## Prompt 29 — Integrate the full viscosity-analysis workflow
+## Prompt 27 — Integrate the full viscosity-analysis workflow
 
 Using my existing Python project.
 
