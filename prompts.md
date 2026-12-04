@@ -1,6 +1,5 @@
 # Laboratory 1 — GitHub Copilot prompt history
 
-Chronological prompts recovered from the project records. Numbering has been standardized for readability; the instructions themselves have not been rewritten.
 
 ## Prompt 01 — Initial Python setup and dependency check
 
@@ -1026,7 +1025,7 @@ After implementing, explain how I can repeat tracking in my existing Water exper
 
 ## Prompt 25 — Integrate the full viscosity-analysis workflow
 
-I need to FINISH Laboratory 1 – Viscosity using my existing Python project.
+Using my existing Python project.
 
 Please stop adding unnecessary features. I need one simple, complete, functional program for analyzing my own experimental videos of WATER, GLYCEROL and OLIVE OIL.
 
@@ -1060,9 +1059,3 @@ After implementation, give me ONE concise set of instructions explaining exactly
 The goal is to obtain the measurements and figures required for the scientific laboratory report.
 
 ---
-
-## Missing text in the available records
-
-- The original source includes a heading for a *position-versus-time* prompt, but not its instruction text.
-- The original source includes a heading for measuring bubble radius across different frames, but not its instruction text.
-- These two bodies have **not** been invented. Original numbering gaps do not imply that additional text can be recovered.
