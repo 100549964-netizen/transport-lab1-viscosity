@@ -44,6 +44,8 @@ To repeat tracking **without recalibrating**, choose the same fluid and **Contin
 - `analyze_bubbles.py`: main runnable scientific program.
 - `requirements.txt`: Python dependencies.
 - `results/`: saved run-specific calibration, manual tracking, plots, and numerical tables.
+
+The program saves new analyses in `results/`. Copies of the experimental results included in this GitHub repository are available in `data/water/`, `data/glycerol/` and `data/oil/`.
 - `DESARROLLO_TECNICO.md`: concise description of methods, program development and result quality checks.
 - `prompts.md`: available chronological Copilot instruction history, including intermediate changes and corrections.
 - `.gitignore`: excludes large videos, local Python environments and caches from Git.
