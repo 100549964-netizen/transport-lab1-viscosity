@@ -69,7 +69,3 @@ The reported `+/-` values use propagated **sample standard deviations** of radiu
 `prompts.md` retains the available chronological history of instructions sent
 to the AI coding assistant, including corrections. It is maintained separately
 so the technical description is readable without losing the development record.
-
-## What to submit (Guide 2)
-
-Deliver the two-page scientific report **as a separate PDF**, full prompt history, runnable Python code ZIP (with README and requirements), and an accessible GitHub repository URL. Keep the GitHub repository and final code ZIP in sync. Do not upload large original videos to the code ZIP.
