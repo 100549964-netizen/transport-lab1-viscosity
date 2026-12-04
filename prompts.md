@@ -10,7 +10,7 @@ Modify the existing setup_check.py script to add visible circular markers at eac
 
 ## Prompt 03 — Load and inspect the glycerol video
 
-Create a simple Python script called video_check.py for Laboratory 1 (Viscosity). Use OpenCV (cv2) to open my experimental video called 'fluids glycerol.MOV'. Use a file selection dialog so I can choose the video from my computer without moving it into my GitHub project. Check that the video opens successfully. Print the frame rate (fps), total number of frames, video duration in seconds, width and height in pixels. Read the first frame, save it as glycerol_first_frame.png in the project folder, and display it using Matplotlib with the correct RGB colors. Include clear error messages if the video cannot be opened or the first frame cannot be read. Keep the code short and readable. Do not modify existing scripts or install packages. Do not analyze bubble motion yet.
+Create a simple Python script called video_check.py for Laboratory 1 (Viscosity). Use OpenCV (cv2) to open the instructor's reference video called 'fluids glycerol.MOV'. Use a file selection dialog so I can choose the video from my computer without moving it into my GitHub project. Check that the video opens successfully. Print the frame rate (fps), total number of frames, video duration in seconds, width and height in pixels. Read the first frame, save it as glycerol_first_frame.png in the project folder, and display it using Matplotlib with the correct RGB colors. Include clear error messages if the video cannot be opened or the first frame cannot be read. Keep the code short and readable. Do not modify existing scripts or install packages. Do not analyze bubble motion yet.
 
 ## Prompt 04 — Compare selected frames from the glycerol video
 
