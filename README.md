@@ -63,9 +63,12 @@ For the model used in the class:
 
 The reported `+/-` values use propagated **sample standard deviations** of radius, density (when 5+ real readings are present) and selected terminal velocities. This is **partial** uncertainty: calibration, image-selection bias, uncertainty in assumptions and systematic/model errors are not fully quantified. Bubbles flagged as strongly non-circular (>1.20 diameter ratio) yield `INCOMPLETE` radius/viscosity status. The rigid-sphere Stokes drag assumption is only approximate for gas bubbles, and wall effects/non-low-Reynolds flow may matter. Do not present flagged viscosity estimates as validated material-property measurements.
 
-## Development documentation
+## Development process
 
-`DESARROLLO_TECNICO.md` explains the implemented methods and validation checks.
-`prompts.md` retains the available chronological history of instructions sent
-to the AI coding assistant, including corrections. It is maintained separately
-so the technical description is readable without losing the development record.
+The program was developed step by step using GitHub Copilot.
+
+Initially, the instructor's glycerol reference video was used to develop and test separate Python scripts for video inspection, bubble tracking, spatial calibration, velocity, bubble radius, density, viscosity and uncertainty calculations. This allowed each part of the analysis to be tested individually.
+
+Once these calculations had been developed, the project was reorganized into a single program, `analyze_bubbles.py`, capable of analyzing water, glycerol and sunflower oil using the same workflow.
+
+Additional prompts were used to integrate the different functions, correct errors and improve the program. The complete development sequence is documented in `prompts.md`.
