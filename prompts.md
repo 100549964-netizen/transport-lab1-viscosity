@@ -374,7 +374,7 @@ Requirements:
 2. Choose several distinct frames in which the SAME tracked bubble is clear, aiming for at least six valid radius measurements.
 3. For each chosen frame, show an enlarged view centered on the tracked bubble while preserving its original pixel coordinates.
 4. Allow me to click the left, right, top and bottom points on the bubble boundary. Provide a clear retry or skip option.
-5. Determine horizontal and vertical diameters in pixels and calculate an approximate radius as the average of both half-diameters.
+5. Determine the horizontal diameter (d_h) and vertical diameter (d_v) in pixels and calculate the equivalent bubble radius using R = sqrt(d_h * d_v) / 2, consistent with Prompt 13.
 6. Convert each radius to centimetres and metres using the saved calibration factor; do not assume any fixed image size.
 7. Save every accepted measurement with its original frame index, timestamp, pixel diameters, radius and shape ratio.
 8. Calculate the mean radius and SAMPLE standard deviation (ddof=1) using only actual accepted measurements.
