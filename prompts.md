@@ -1070,7 +1070,7 @@ After implementing, explain how I can repeat tracking in my existing Water exper
 
 Using my existing Python project.
 
-Please stop adding unnecessary features. I need one simple, complete, functional program for analyzing my own experimental videos of WATER, GLYCEROL and OLIVE OIL.
+Please stop adding unnecessary features. I need one simple, complete, functional program for analyzing my own experimental videos of WATER, GLYCEROL and SUNFLOWER OIL.
 
 We already have analyze_bubbles.py with working video selection, calibration and manual tracking. We also have existing glycerol scripts for velocity, radius, viscosity and uncertainty calculations.
 
